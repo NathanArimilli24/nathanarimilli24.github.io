@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nathan Arimilli — Business & Financial Analytics</title>
+  <meta name="description" content="Nathan Arimilli — Business and Financial Analytics. Projects in investment, portfolio analytics, machine learning, and optimization." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2a43'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>NA</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="dark">
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Home">
+        <span class="brand-mark">NA</span>
+        <span class="brand-name">Nathan Arimilli</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm nav-contact-btn" href="#contact">Get in touch</a>
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" id="heroLocation"></p>
+          <h1 id="heroName"></h1>
+          <p class="hero-tagline" id="heroTagline"></p>
+          <p class="hero-headline" id="heroHeadline"></p>
+          <div class="hero-cta" id="heroCta"></div>
+        </div>
+        <div class="hero-photo" id="heroPhoto" hidden>
+          <img id="heroPhotoImg" alt="Nathan Arimilli" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text" id="aboutText"></div>
+          <aside class="about-side">
+            <h3 class="side-title">Education</h3>
+            <div id="educationList"></div>
+            <h3 class="side-title">Highlights</h3>
+            <ul class="highlight-list" id="activitiesList"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Work Experience</h2>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-sub">A selection of financial, business, and data analytics projects. Filter by focus area, or open any project for details and code.</p>
+
+        <div class="projects-controls">
+          <div class="filter-group" id="trackFilter">
+            <button class="chip-btn is-active" data-track="all">All</button>
+            <button class="chip-btn" data-track="Financial &amp; Investment Analytics">Financial &amp; Investment Analytics</button>
+            <button class="chip-btn" data-track="Business Analytics">Business Analytics</button>
+          </div>
+          <input type="search" id="projectSearch" class="search-input" placeholder="Search projects, tools, methods…" aria-label="Search projects" />
+        </div>
+
+        <div class="project-grid" id="projectGrid"></div>
+        <p class="empty-msg" id="emptyMsg" hidden>No projects match that filter.</p>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid" id="skillsGrid"></div>
+        <div class="interests">
+          <span class="interests-label">Interests:</span>
+          <span id="interestsList"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">Get in touch</h2>
+        <p class="contact-sub">Open to financial analyst and business and data analyst roles. Let's connect.</p>
+        <div class="contact-links" id="contactLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footerName"></span>
+      <span class="footer-note">Built and maintained as a living portfolio. <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <!-- Data (edit these files to add / remove / change content) -->
+  <script src="data/profile.js"></script>
+  <script src="data/experience.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
